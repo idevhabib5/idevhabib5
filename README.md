@@ -4,7 +4,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=600&lines=Full+Stack+Lead+%26+Senior+Engineer;Next.js+14+%7C+AI+Agents+%7C+Supabase;Building+Scalable+Real-Time+Systems" alt="Typing SVG" />
 </p>
 
-<h3 align="center">🇵🇰 Full Stack Lead & Senior Software Engineer</h3>
+<h3 align="center">🇵🇰 Full Stack Lead & Software Engineer</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=idevhabib5&label=Profile%20Views&color=0e75b6&style=flat" />
