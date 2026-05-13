@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Habib Ur Rahman</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=600&lines=Full+Stack+Lead+%26+Senior+Engineer;Next.js+14+%7C+AI+Agents+%7C+Supabase;Building+Scalable+Real-Time+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=600&lines=Full+Stack+Lead+%26+Software+Engineer;Next.js+14+%7C+AI+Agents+%7C+Supabase;Building+Scalable+Real-Time+Systems" alt="Typing SVG" />
 </p>
 
 <h3 align="center">🇵🇰 Full Stack Lead & Software Engineer</h3>
