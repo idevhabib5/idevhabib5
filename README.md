@@ -1,89 +1,58 @@
-<h1 align="center">Hi 👋, I'm Habib Ur Rahman</h1>
+<a href="https://ihabib.tech/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/islamabad.png">
+    <img src="./assets/islamabad.svg" width="100%" alt="Habib Ur Rehman, full-stack developer in Islamabad, Pakistan. Visit my portfolio.">
+  </picture>
+</a>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=600&lines=Full+Stack+Lead+%26+Software+Engineer;Next.js+14+%7C+AI+Agents+%7C+Supabase;Building+Scalable+Real-Time+Systems" alt="Typing SVG" />
+  <strong><a href="https://ihabib.tech/">Portfolio</a></strong> &nbsp; · &nbsp;
+  <a href="https://ihabib.tech/resume.pdf">Résumé</a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/habiburrehmannn/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="mailto:idrhabib5@gmail.com">Email</a>
 </p>
 
-<h3 align="center">🇵🇰 Full Stack Lead & Software Engineer</h3>
+I build web apps for small businesses and students. At **MicroKosm**, I built reusable React components and integrated Supabase Auth with PostgreSQL. My team took **first place** among **120+ teams** in a national full-stack competition.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=idevhabib5&label=Profile%20Views&color=0e75b6&style=flat" />
-</p>
+## Selected projects
 
-<p align="center">
-  <a href="https://linkedin.com/in/habiburrehmannn">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="mailto:idrhabib5@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Me-red?style=for-the-badge&logo=gmail" />
-  </a>
-</p>
+**[Campaignly.AI](https://campaignlyai.ihabib.tech/)** · `Next.js` `Prisma` · [Source](https://github.com/idevhabib5/CampaignlyAI)\
+Local businesses can draft Facebook and Instagram ads, organize leads and plan WhatsApp follow-ups in one workspace.
 
----
+**[Roshan Rozgar](https://roshan-rozgar-rho.vercel.app/)** · `Gemini` `Socket.IO` · [Source](https://github.com/idevhabib5/ROSHAN-ROZGAR)\
+People in Islamabad can find nearby tradespeople by voice. The interface supports Urdu, Roman Urdu and English.
 
-### 🚀 About Me
-- 🔭 Leading teams building **scalable Next.js 14 applications**
-- 🌱 Exploring **AI Agents & LLM Orchestration**
-- 💬 Ask me about **Next.js App Router, Supabase RLS, Real-time Systems**
-- ⚡ Fun fact: **Extrovert & Team Builder**
+**[LexiRecall](https://lexirecall-xj43.vercel.app/learn)** · `Supabase` · [733 entries](https://lexirecall-xj43.vercel.app/book)\
+Students use illustrations to tell *accept* from *except*, then write sentences and rate their recall.
 
----
+**[CUI Registration](https://cui-registration.vercel.app/)** · `TypeScript` `Zod` · [Source](https://github.com/idevhabib5/Cui-Registration)\
+Students can share a filtered course catalog with a single URL. In the [updated demo](https://assignment4-five-black.vercel.app/), I added [API validation and rate limiting](https://github.com/idevhabib5/Advanced-web-assignment-04).
+
+## Inside TrafficFlow
+
+I built a C++ simulator to study how road closures and signal timing affect traffic. I used MPI to divide the road network among processes and OpenMP to update vehicles in parallel. [Project overview](https://traffic-simulator-zeta.vercel.app/)
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/trafficflow.png">
+  <img src="./assets/trafficflow.svg" width="100%" alt="Educational simulation with synthetic traffic. Vehicle 7 waits at a red light. Process 1 takes over at tick 68, then process 2 at tick 79. The animation shortens the wait.">
+</picture>
+
+In this test, vehicle 7 waits at a red light, then crosses two process boundaries. I compared the four-process run with a single-process baseline. The simulation states matched at **all 300 steps**.
+
+## Tools I use
+
+- **Web** · TypeScript, React, Next.js, Tailwind CSS
+- **APIs and data** · Node.js, Prisma, PostgreSQL, Supabase, MongoDB
+- **Systems** · C++, Python, MPI, OpenMP, Docker, Kubernetes
 
 <details>
-<summary><h3>🧠 Languages & Tools (click to expand)</h3></summary>
+<summary><strong>More projects</strong></summary>
 
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="40"/>
+- [Course registration API](https://github.com/idevhabib5/lab14) uses Express and MongoDB. [GitHub Actions](https://github.com/idevhabib5/lab14/actions/runs/50279463990) runs the Jest and Newman tests.
+- [UniVerse](https://uni-verse-livid.vercel.app/) brings student communities, discussions and chat together. [Source](https://github.com/idevhabib5/UniVerse)
+- [Yaran Thread](https://yaaran-thread.vercel.app/) is a storefront for handmade crochet and custom orders. [Source](https://github.com/idevhabib5/Yaaran-Thread)
+- [Mr Puff](https://www.mrpuff.store/) is an online store with product filters, brand collections and a shopping cart.
 
-  <img src="https://cdn.worldvectorlogo.com/logos/next-js.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="40"/>
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="40"/>
-  <img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" width="40"/>
-
-  <img src="https://www.vectorlogo.zone/logos/supabase/supabase-icon.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" width="40"/>
-
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="40"/>
-  <img src="https://www.vectorlogo.zone/logos/openai/openai-icon.svg" width="40"/>
-  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" width="40"/>
-</p>
 </details>
 
----
-
-### 🏆 GitHub Achievements
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=idevhabib5&row=1&column=6&no-frame=true" 
-       alt="GitHub Achievements" 
-       onerror="this.style.display='none'; this.insertAdjacentHTML('afterend','<b>GitHub Achievements not available</b>');"/>
-  <noscript><b>GitHub Achievements not available</b></noscript>
-</p>
-
----
-
-### 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=idevhabib5&show_icons=true&theme=default&cache_seconds=1800" 
-       alt="GitHub Stats" 
-       onerror="this.style.display='none'; this.insertAdjacentHTML('afterend','<b>GitHub Stats not available</b>');"/>
-  <noscript><b>GitHub Stats not available</b></noscript>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=idevhabib5&theme=default" 
-       alt="GitHub Streak" 
-       onerror="this.style.display='none'; this.insertAdjacentHTML('afterend','<b>GitHub Streak not available</b>');"/>
-  <noscript><b>GitHub Streak not available</b></noscript>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=idevhabib5&layout=compact&theme=default" 
-       alt="Top Languages" 
-       onerror="this.style.display='none'; this.insertAdjacentHTML('afterend','<b>Top Languages not available</b>');"/>
-  <noscript><b>Top Languages not available</b></noscript>
-</p>
+I’m open to full-time roles, freelance projects and collaborations. [Get in touch](mailto:idrhabib5@gmail.com).

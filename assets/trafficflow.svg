@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="214" viewBox="0 0 1080 214" role="img" aria-labelledby="title desc">
+  <title id="title">TrafficFlow · Vehicle 7 crossing MPI process boundaries</title>
+  <desc id="desc">Educational simulation • synthetic traffic. A car waits for a green light before passing from process 0 to 1 at tick 68 and to process 2 at tick 79. The wait is shortened for playback.</desc>
+  <style>
+    text { font-family: Consolas, 'Liberation Mono', monospace; font-size: 23px; font-weight: 600; text-anchor: middle }
+    @media (prefers-reduced-motion: no-preference) {
+      #vehicle { animation: travel 8s linear -2.1s infinite }
+      #signal { animation: switch 8s steps(1,end) -2.1s infinite }
+      #first { animation: first 8s steps(1,end) -2.1s infinite }
+      #second { animation: second 8s steps(1,end) -2.1s infinite }
+      #third { animation: third 8s steps(1,end) -2.1s infinite }
+    }
+    @keyframes travel {
+      0% { transform: translateX(74px); opacity: 0 }
+      4% { opacity: 1 }
+      8% { transform: translateX(113px) }
+      18% { transform: translateX(247px) }
+      24%, 43% { transform: translateX(331px) }
+      46% { transform: translateX(380px) }
+      53% { transform: translateX(435px) }
+      66% { transform: translateX(700px) }
+      73% { transform: translateX(755px) }
+      86%, 100% { transform: translateX(1009px) }
+      92% { opacity: 1 }
+      98%, 100% { opacity: 0 }
+    }
+    @keyframes switch { 0%, 96% { fill: #ff746f } 42% { fill: #68efc3 } }
+    @keyframes first { 0% { opacity: 1 } 46% { opacity: .22 } }
+    @keyframes second { 0%, 66% { opacity: .22 } 46% { opacity: 1 } }
+    @keyframes third { 0%, 98% { opacity: .22 } 66% { opacity: 1 } }
+  </style>
+  <defs>
+    <clipPath id="round"><rect width="1080" height="214" rx="17"/></clipPath>
+    <linearGradient id="sky" x2="1" y2=".4">
+      <stop stop-color="#091531"/><stop offset=".62" stop-color="#17264a"/><stop offset="1" stop-color="#202753"/>
+    </linearGradient>
+    <linearGradient id="beam">
+      <stop stop-color="#bbf6ff" stop-opacity=".6"/><stop offset="1" stop-color="#c5f8ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="paint" x2="0" y2="1">
+      <stop stop-color="#809ecc"/><stop offset=".22" stop-color="#ffffff"/><stop offset=".73" stop-color="#e8ecfa"/><stop offset="1" stop-color="#7787b5"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#99bfff" opacity=".09"/>
+    </pattern>
+    <pattern id="flag" width="14" height="14" patternUnits="userSpaceOnUse">
+      <path fill="#c5d2ee" d="M0 0H7V7H0ZM7 7H14V14H7Z"/>
+    </pattern>
+    <g id="chevron" stroke="#687ca9" stroke-width="3" fill="none">
+      <path d="m-10-7 8 7-8 7m10-14 8 7-8 7"/>
+    </g>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="1080" height="214" fill="url(#sky)"/>
+    <rect width="1080" height="214" fill="url(#grid)"/>
+    <rect y="66" width="1080" height="76" fill="#293750"/>
+    <path stroke="#919fbc" stroke-width="2" d="M0 71H1080M0 137H1080"/>
+    <path stroke="#8b99b1" stroke-width="3" stroke-dasharray="20 22" d="M0 104H1080" opacity=".6"/>
+    <path stroke="#d1def6" stroke-width="2" stroke-dasharray="6 6" d="M380 49V153M700 49V153"/>
+    <path fill="url(#flag)" d="M987 76H1008V132H987Z"/>
+    <use href="#chevron" x="193" y="104"/><use href="#chevron" x="545" y="104"/>
+    <use href="#chevron" x="865" y="104"/>
+    <g fill="#c5d4ef">
+      <text x="42" y="40" style="text-anchor:start">Vehicle 7</text>
+      <text x="380" y="40">Tick 68</text>
+      <text x="700" y="40">Tick 79</text>
+      <text x="1038" y="40" style="text-anchor:end">Finish</text>
+    </g>
+    <path stroke="#e5eaf3" stroke-width="4" d="M367 79V129"/>
+    <g id="signal" fill="#ff746f">
+      <rect x="352" y="58" width="31" height="19" rx="8" fill="#050c22" stroke="#6e82a8"/>
+      <circle cx="367.5" cy="67.5" r="12" opacity=".15"/>
+      <circle cx="367.5" cy="67.5" r="6.3"/>
+    </g>
+    <g transform="translate(0 104)">
+      <g id="vehicle" transform="translate(331)">
+        <path fill="url(#beam)" d="M28-14 91-30V-1H28ZM28 14 91 30V1H28Z"/>
+        <rect x="-32" y="-14" width="65" height="35" rx="13" fill="#020a22" opacity=".65"/>
+        <path d="M-21-16H16Q32-15 32-8V8Q32 15 16 16H-21Q-31 16-31 8V-8Q-31-16-21-16Z" fill="url(#paint)"/>
+        <path fill="#203251" d="M-20-11-13-9V9L-20 11Q-25 0-20-11ZM7-9 17-12Q23 0 17 12L7 9ZM-14-13H12L6-10H-10ZM-14 13H12L6 10H-10Z"/>
+        <path stroke="#fff8c9" stroke-width="3.5" stroke-linecap="round" d="M30-6 28-11M30 6 28 11"/>
+        <path stroke="#ff775c" stroke-width="4" stroke-linecap="round" d="M-30-6V-10M-30 6V10"/>
+        <path stroke="#a9bbd8" stroke-width="3.5" stroke-linecap="round" d="M8-15 6-19M8 15 6 19"/>
+      </g>
+    </g>
+    <g stroke-width="5" stroke-linecap="round">
+      <path id="first" d="M49 152H372" stroke="#72e3e7"/>
+      <path id="second" d="M388 152H692" stroke="#bdacfa"/>
+      <path id="third" d="M708 152H1031" stroke="#ffb788"/>
+    </g>
+    <text x="210" y="190" fill="#83e8ee">Process 0</text>
+    <text x="540" y="190" fill="#c8baff">Process 1</text>
+    <text x="870" y="190" fill="#ffc299">Process 2</text>
+  </g>
+</svg>
