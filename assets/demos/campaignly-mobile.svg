@@ -1,0 +1,247 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="484" viewBox="0 0 620 484" role="img" aria-labelledby="title desc">
+  <title id="title">Campaignly.AI</title>
+  <desc id="desc">A gym ad turns into an opt-in lead and a WhatsApp conversation.</desc>
+  <style>
+      text { font-family: Arial, "Liberation Sans", sans-serif }
+      @media (prefers-reduced-motion: no-preference) {
+        .intro1 { animation: intro1 12s ease-in-out infinite }
+        .reveal2 { animation: reveal2 12s ease-in-out infinite }
+        .reveal3 { animation: reveal3 12s ease-in-out infinite }
+        #type4 { animation: type4 12s steps(19,end) infinite }
+        .click5 { animation: click5 12s ease-out infinite }
+        .pointer6 { animation: pointer6 12s cubic-bezier(.43,.02,.18,1) infinite }
+        .reveal7 { animation: reveal7 12s ease-in-out infinite }
+        .reveal8 { animation: reveal8 12s ease-in-out infinite }
+        .click9 { animation: click9 12s ease-out infinite }
+        .pointer10 { animation: pointer10 12s cubic-bezier(.43,.02,.18,1) infinite }
+        .reveal11 { animation: reveal11 12s ease-in-out infinite }
+        #type12 { animation: type12 12s steps(23,end) infinite }
+        .reveal13 { animation: reveal13 12s ease-in-out infinite }
+        .reveal14 { animation: reveal14 12s ease-in-out infinite }
+        .intro15 { animation: intro15 12s ease-in-out infinite }
+        .reveal16 { animation: reveal16 12s ease-in-out infinite }
+        .reveal17 { animation: reveal17 12s ease-in-out infinite }
+      }
+      @keyframes intro1 { 0%,30% {opacity:1;transform:translateY(0)} 33%,96% {opacity:0;transform:translateY(0px)} 100% {opacity:1;transform:translateY(0)} }
+      @keyframes reveal2 { 0%,30% {opacity:0;transform:translateY(0px)} 34%,62% {opacity:1;transform:translateY(0)} 66%,100% {opacity:0;transform:translateY(0)} }
+      @keyframes reveal3 { 0%,62% {opacity:0;transform:translateY(0px)} 66%,96% {opacity:1;transform:translateY(0)} 100% {opacity:0;transform:translateY(0)} }
+      @keyframes type4 { 0%,3% {transform:scaleX(0)} 18%,100% {transform:scaleX(1)} }
+      @keyframes click5 { 0%,25% {transform:scale(.25);opacity:0} 26% {opacity:1} 31%,100% {transform:scale(1.7);opacity:0} }
+      @keyframes pointer6 { 0% {transform:translate(334px,318px) scale(0.9);opacity:0} 15% {transform:translate(312px,302px) scale(0.9);opacity:1} 24% {transform:translate(491px,293px) scale(0.9);opacity:1} 26% {transform:translate(491px,293px) scale(0.68);opacity:1} 28% {transform:translate(491px,293px) scale(0.9);opacity:1} 30% {transform:translate(491px,293px) scale(0.9);opacity:0} 100% {transform:translate(491px,293px) scale(0.9);opacity:0} }
+      @keyframes reveal7 { 0%,36% {opacity:0;transform:translateY(7px)} 40%,62% {opacity:1;transform:translateY(0)} 67%,100% {opacity:0;transform:translateY(0)} }
+      @keyframes reveal8 { 0%,42% {opacity:0;transform:translateY(12px)} 46%,62% {opacity:1;transform:translateY(0)} 66%,100% {opacity:0;transform:translateY(0)} }
+      @keyframes click9 { 0%,56% {transform:scale(.25);opacity:0} 57% {opacity:1} 62%,100% {transform:scale(1.7);opacity:0} }
+      @keyframes pointer10 { 0% {transform:translate(510px,300px) scale(0.88);opacity:0} 46% {transform:translate(520px,304px) scale(0.88);opacity:0} 50% {transform:translate(516px,303px) scale(0.88);opacity:1} 55% {transform:translate(472px,274px) scale(0.88);opacity:1} 57% {transform:translate(472px,274px) scale(0.67);opacity:1} 59% {transform:translate(472px,274px) scale(0.88);opacity:1} 62% {transform:translate(472px,274px) scale(0.88);opacity:0} 100% {transform:translate(472px,274px) scale(0.88);opacity:0} }
+      @keyframes reveal11 { 0%,73% {opacity:0;transform:translateY(12px)} 78%,96% {opacity:1;transform:translateY(0)} 100% {opacity:0;transform:translateY(0)} }
+      @keyframes type12 { 0%,82% {transform:scaleX(0)} 89%,100% {transform:scaleX(1)} }
+      @keyframes reveal13 { 0%,80% {opacity:0;transform:translateY(6px)} 82%,96% {opacity:1;transform:translateY(0)} 100% {opacity:0;transform:translateY(0)} }
+      @keyframes reveal14 { 0%,89% {opacity:0;transform:translateY(5px)} 92%,96% {opacity:1;transform:translateY(0)} 100% {opacity:0;transform:translateY(0)} }
+      @keyframes intro15 { 0%,30% {opacity:1;transform:translateY(0)} 33%,96% {opacity:0;transform:translateY(-8px)} 100% {opacity:1;transform:translateY(0)} }
+      @keyframes reveal16 { 0%,30% {opacity:0;transform:translateY(10px)} 34%,62% {opacity:1;transform:translateY(0)} 66%,100% {opacity:0;transform:translateY(0)} }
+      @keyframes reveal17 { 0%,62% {opacity:0;transform:translateY(10px)} 66%,96% {opacity:1;transform:translateY(0)} 100% {opacity:0;transform:translateY(0)} }
+  </style>
+  <defs>
+    <clipPath id="frame">
+      <rect x="0" y="0" width="620" height="484" rx="25" fill="#fff" />
+    </clipPath>
+    <linearGradient id="night" x2="1" y2="1">
+      <stop stop-color="#072525"/>
+      <stop offset="1" stop-color="#08524d"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#16b695" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#16b695" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.4" fill="#ffffff" opacity=".22"/>
+    </pattern>
+    <clipPath id="window">
+      <rect x="0" y="0" width="560" height="340" rx="18" fill="#fff" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect x="0" y="0" width="620" height="484" rx="0" fill="url(#night)" />
+    <circle cx="465" cy="217.8" r="465" fill="url(#glow)" />
+    <rect x="223.2" y="0" width="396.8" height="484" rx="0" fill="url(#dots)" />
+    <circle cx="397" cy="261.36" r="274" fill="none" stroke="#8af0d3" stroke-width="1.1" opacity=".15"/>
+    <circle cx="397" cy="261.36" r="296" fill="none" stroke="#8af0d3" stroke-width="1.1" opacity=".15"/>
+    <circle cx="397" cy="261.36" r="318" fill="none" stroke="#8af0d3" stroke-width="1.1" opacity=".15"/>
+    <circle cx="397" cy="261.36" r="340" fill="none" stroke="#8af0d3" stroke-width="1.1" opacity=".15"/>
+    <circle cx="397" cy="261.36" r="362" fill="none" stroke="#8af0d3" stroke-width="1.1" opacity=".15"/>
+    <g transform="translate(28 22) scale(0.78125)">
+      <rect width="64" height="64" rx="14" fill="#0F766E"/>
+      <path
+          d="M42.5 20.5C39.8 17.4 35.7 15.5 31.2 15.5C22.3 15.5 15 22.8 15 31.7C15 40.6 22.3 47.9 31.2 47.9C35.7 47.9 39.8 46 42.5 42.9"
+          stroke="#ECFDF5"
+          stroke-width="5"
+          stroke-linecap="round"
+        />
+      <rect x="34" y="34" width="5.5" height="12" rx="1.5" fill="#ECFDF5"/>
+      <rect x="41.5" y="28" width="5.5" height="18" rx="1.5" fill="#ECFDF5"/>
+      <rect x="49" y="22" width="5.5" height="24" rx="1.5" fill="#EA580C"/>
+    </g>
+    <text x="92" y="60" font-size="37" font-weight="700" fill="#fff" text-anchor="start" letter-spacing="-1.4">Campaignly.AI</text>
+    <g transform="translate(578 46) scale(0.82)">
+      <path d="M-8 8 8-8M-6-8H8V6" fill="none" stroke="#fff" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" />
+    </g>
+    <g transform="translate(35 452) scale(1)">
+      <rect x="0" y="0" width="179.33" height="5" rx="2.5" fill="#ffffff3d" />
+      <g class="intro1" >
+        <rect x="0" y="0" width="179.33" height="5" rx="2.5" fill="#ffba80" />
+      </g>
+    </g>
+    <g transform="translate(220.33 452) scale(1)">
+      <rect x="0" y="0" width="179.33" height="5" rx="2.5" fill="#ffffff3d" />
+      <g class="reveal2" opacity="0">
+        <rect x="0" y="0" width="179.33" height="5" rx="2.5" fill="#ffba80" />
+      </g>
+    </g>
+    <g transform="translate(405.66 452) scale(1)">
+      <rect x="0" y="0" width="179.33" height="5" rx="2.5" fill="#ffffff3d" />
+      <g class="reveal3" opacity="0">
+        <rect x="0" y="0" width="179.33" height="5" rx="2.5" fill="#ffba80" />
+      </g>
+    </g>
+    <rect x="30" y="98" width="560" height="340" rx="18" fill="#091c32" opacity=".07"/>
+    <rect x="30" y="93" width="560" height="340" rx="18" fill="#091c32" opacity=".08"/>
+    <g transform="translate(30 89) scale(1)">
+      <g clip-path="url(#window)">
+        <rect x="0" y="0" width="560" height="340" rx="0" fill="#eff9f6" />
+        <g class="intro15" >
+          <rect x="0" y="0" width="560" height="63" rx="0" fill="#fff" />
+          <circle cx="34" cy="31" r="20" fill="#0c766c" />
+          <g transform="translate(34 31) scale(0.78)">
+            <path d="M-10 9V0M0 9V-6M10 9V-12" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+          </g>
+          <text x="67" y="40" font-size="25" font-weight="700" fill="#082e33" text-anchor="start" >Create ad</text>
+          <text x="535" y="39" font-size="18" font-weight="600" fill="#53657a" text-anchor="end" >Momentum Fitness</text>
+          <g transform="translate(21 82) scale(0.79)">
+            <clipPath id="poster">
+              <rect x="0" y="0" width="400" height="200" rx="15" fill="#fff" />
+            </clipPath>
+            <g clip-path="url(#poster)">
+              <rect x="0" y="0" width="400" height="200" rx="15" fill="#07564c" />
+              <circle cx="307" cy="96" r="88" fill="#ff9855" />
+              <path d="M-40 202Q120 134 205 158T445 80" fill="none" stroke="#94ead4" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" transform="translate(0 0)"/>
+              <path d="M-40 202Q120 134 205 158T445 80" fill="none" stroke="#94ead4" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" transform="translate(0 6)"/>
+              <path d="M-40 202Q120 134 205 158T445 80" fill="none" stroke="#94ead4" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" transform="translate(0 12)"/>
+              <path d="M-40 202Q120 134 205 158T445 80" fill="none" stroke="#94ead4" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" transform="translate(0 18)"/>
+              <path d="M-40 202Q120 134 205 158T445 80" fill="none" stroke="#94ead4" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" transform="translate(0 24)"/>
+              <path d="M-40 202Q120 134 205 158T445 80" fill="none" stroke="#94ead4" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" transform="translate(0 30)"/>
+              <path d="M-40 202Q120 134 205 158T445 80" fill="none" stroke="#94ead4" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" transform="translate(0 36)"/>
+              <path d="M-40 202Q120 134 205 158T445 80" fill="none" stroke="#94ead4" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" transform="translate(0 42)"/>
+              <path d="M-40 202Q120 134 205 158T445 80" fill="none" stroke="#94ead4" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" transform="translate(0 48)"/>
+              <path d="M-40 202Q120 134 205 158T445 80" fill="none" stroke="#94ead4" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" transform="translate(0 54)"/>
+              <path d="M303 51Q314 40 329 50L336 62 321 87 300 108 308 121 291 139 255 114Z" fill="#0c2927" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+              <circle cx="342" cy="35" r="15" fill="#0c2927" />
+              <path d="M331 27Q298 8 295 38L280 47Q303 48 312 36Z" fill="#0c2927" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+              <path d="M316 58L270 57 238 85M323 64L350 92 379 59" fill="none" stroke="#0c2927" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" />
+              <path d="M271 111L237 150 171 137M287 123L337 123 316 191" fill="none" stroke="#0c2927" stroke-width="22" stroke-linejoin="round" stroke-linecap="round" />
+              <path d="M172 135L160 151M314 192L336 196" fill="none" stroke="#0c2927" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+              <text x="22" y="53" font-size="40" font-weight="700" fill="#fff" text-anchor="start" >7 days.</text>
+              <text x="22" y="93" font-size="34" font-weight="700" fill="#fff" text-anchor="start" >Get moving.</text>
+              <rect x="22" y="111" width="82" height="35" rx="17.5" fill="#ffbf7f" />
+              <text x="63" y="135.85" font-size="21" font-weight="700" fill="#082e33" text-anchor="middle" >A$25</text>
+            </g>
+          </g>
+          <text x="358" y="105" font-size="18" font-weight="600" fill="#53657a" text-anchor="start" >Audience</text>
+          <text x="358" y="134" font-size="22" font-weight="700" fill="#082e33" text-anchor="start" >Local area</text>
+          <path d="M358 152H531" fill="none" stroke="#c8ddd9" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+          <text x="358" y="181" font-size="18" font-weight="600" fill="#53657a" text-anchor="start" >Offer</text>
+          <text x="358" y="211" font-size="22" font-weight="700" fill="#082e33" text-anchor="start" >7-day pass</text>
+          <rect x="22" y="260" width="332" height="57" rx="12" fill="#fff" stroke="#b9ccc9" stroke-width="1.5"/>
+          <g transform="translate(38 296) scale(1)">
+            <clipPath id="masktype4">
+              <rect x="0" y="-22" width="219" height="30.799999999999997" rx="0" fill="#fff" id="type4"/>
+            </clipPath>
+            <text x="0" y="0" font-size="22" font-weight="600" fill="#082e33" text-anchor="start" clip-path="url(#masktype4)">Try a week for A$25</text>
+          </g>
+          <rect x="368" y="260" width="170" height="57" rx="12" fill="#0c766c" />
+          <text x="453" y="296.2" font-size="22" font-weight="700" fill="#fff" text-anchor="middle" >Publish ad</text>
+          <g transform="translate(491 293) scale(1)">
+            <g class="click5" opacity="0">
+              <circle cx="0" cy="0" r="22" fill="none" stroke="#fff" stroke-width="1.5"/>
+            </g>
+          </g>
+          <g class="pointer6" opacity="0">
+            <path d="M1 2 10 37 17 25 25 40 32 36 24 21 38 21Z" fill="#10223c" stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+          </g>
+        </g>
+        <g class="reveal16" opacity="0">
+          <rect x="0" y="0" width="560" height="63" rx="0" fill="#fff" />
+          <circle cx="34" cy="31" r="20" fill="#0c766c" />
+          <g transform="translate(34 31) scale(0.78)">
+            <path d="M-10 9V0M0 9V-6M10 9V-12" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+          </g>
+          <text x="67" y="40" font-size="25" font-weight="700" fill="#082e33" text-anchor="start" >Lead inbox</text>
+          <text x="535" y="39" font-size="18" font-weight="600" fill="#53657a" text-anchor="end" >1 new inquiry</text>
+          <rect x="22" y="83" width="516" height="235" rx="16" fill="#fff" stroke="#cde7e2" stroke-width="1.5"/>
+          <circle cx="71" cy="133" r="30" fill="#ffe0ba" />
+          <text x="71" y="141" font-size="22" font-weight="700" fill="#98461b" text-anchor="middle" >OM</text>
+          <text x="119" y="128" font-size="26" font-weight="700" fill="#082e33" text-anchor="start" >Olivia Mitchell</text>
+          <text x="120" y="155" font-size="20" font-weight="500" fill="#53657a" text-anchor="start" >7-day studio pass</text>
+          <rect x="412" y="108" width="98" height="42" rx="21" fill="#d5f8ee" />
+          <text x="461" y="136" font-size="20" font-weight="700" fill="#0c766c" text-anchor="middle" >New</text>
+          <path d="M44 179H516" fill="none" stroke="#dbe9e7" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+          <g class="reveal7" >
+            <circle cx="61" cy="213" r="14" fill="#0c766c" />
+            <g transform="translate(61 213) scale(1)">
+              <path d="M-7 0l5 5L8-6" fill="none" stroke="#fff" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+            </g>
+            <text x="88" y="220" font-size="22" font-weight="600" fill="#082e33" text-anchor="start" >Opted in to WhatsApp</text>
+          </g>
+          <g class="reveal8" >
+            <rect x="45" y="246" width="468" height="52" rx="12" fill="#e4f8f0" />
+            <g transform="translate(75 272) scale(0.95)">
+              <path d="M-8 8C-21-7-3-20 8-10 20 0 8 15-3 11l-10 2 3-7" fill="none" stroke="#0c766c" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+            </g>
+            <text x="106" y="280" font-size="21" font-weight="700" fill="#0c766c" text-anchor="start" >New message</text>
+            <g transform="translate(480 271) scale(1)">
+              <path d="M-8 8 8-8M-6-8H8V6" fill="none" stroke="#0c766c" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" />
+            </g>
+          </g>
+          <g transform="translate(472 274) scale(1)">
+            <g class="click9" opacity="0">
+              <circle cx="0" cy="0" r="22" fill="none" stroke="#0c766c" stroke-width="1.5"/>
+            </g>
+          </g>
+          <g class="pointer10" opacity="0">
+            <path d="M1 2 10 37 17 25 25 40 32 36 24 21 38 21Z" fill="#10223c" stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+          </g>
+        </g>
+        <g class="reveal17" opacity="0">
+          <rect x="0" y="0" width="560" height="340" rx="0" fill="#e7f2e9" />
+          <rect x="0" y="0" width="560" height="63" rx="0" fill="#fff" />
+          <circle cx="34" cy="31" r="20" fill="#0c766c" />
+          <g transform="translate(34 31) scale(0.78)">
+            <path d="M-10 9V0M0 9V-6M10 9V-12" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+          </g>
+          <text x="67" y="40" font-size="25" font-weight="700" fill="#082e33" text-anchor="start" >Olivia Mitchell</text>
+          <text x="535" y="39" font-size="18" font-weight="600" fill="#53657a" text-anchor="end" >WhatsApp</text>
+          <rect x="23" y="84" width="341" height="58" rx="15" fill="#fff" />
+          <text x="43" y="120" font-size="22" font-weight="500" fill="#082e33" text-anchor="start" >Is the pass still available?</text>
+          <g class="reveal11" >
+            <rect x="111" y="155" width="424" height="80" rx="16" fill="#bcf3d3" />
+            <text x="132" y="187" font-size="22" font-weight="500" fill="#082e33" text-anchor="start" >Yes! A$25 for seven days.</text>
+            <text x="132" y="217" font-size="22" font-weight="500" fill="#082e33" text-anchor="start" >Which class would you like?</text>
+            <path d="M488 211l6 6 12-12M496 211l6 6 12-12" fill="none" stroke="#1578ac" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+          </g>
+          <g class="reveal13" >
+            <rect x="23" y="252" width="303" height="61" rx="15" fill="#fff" />
+            <g transform="translate(43 290) scale(1)">
+              <clipPath id="masktype12">
+                <rect x="0" y="-22" width="240" height="30.799999999999997" rx="0" fill="#fff" id="type12"/>
+              </clipPath>
+              <text x="0" y="0" font-size="22" font-weight="500" fill="#082e33" text-anchor="start" clip-path="url(#masktype12)">Saturday at 10, please.</text>
+            </g>
+          </g>
+          <g class="reveal14" >
+            <rect x="344" y="257" width="190" height="49" rx="12" fill="#0c766c" />
+            <text x="439" y="288.15" font-size="19" font-weight="700" fill="#fff" text-anchor="middle" >Owner handoff</text>
+          </g>
+        </g>
+      </g>
+    </g>
+    <rect x="30" y="89" width="560" height="340" rx="18" fill="none" stroke="#ffffffa6" stroke-width="1.5"/>
+  </g>
+</svg>

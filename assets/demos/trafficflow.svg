@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="237.5" viewBox="-5 -3.125 490 306.25" role="img" aria-labelledby="title desc">
+  <title id="title">TrafficFlow</title>
+  <desc id="desc">Synthetic traffic. Car 7 waits at red and transfers between MPI processes at ticks 68 and 79. The wait is shortened.</desc>
+  <style>
+      text { font-family: Arial, "Liberation Sans", sans-serif }
+      @media (prefers-reduced-motion: no-preference) {
+        .signal1 { animation: signal1 10s steps(1,end) infinite }
+        .vehicle2 { animation: vehicle2 10s linear infinite }
+        .process3 { animation: process3 10s steps(1,end) infinite }
+        .process4 { animation: process4 10s steps(1,end) infinite }
+        .process5 { animation: process5 10s steps(1,end) infinite }
+        .playback6 { animation: playback6 10s linear infinite }
+      }
+      @keyframes signal1 { 0%,94%{fill:#ff7261} 30%{fill:#6ef2bf} }
+      @keyframes vehicle2 { 0%{transform:translateX(29px);opacity:0} 3%{opacity:1} 14%,30%{transform:translateX(118px)} 36%{transform:translateX(153px)} 43%{transform:translateX(170px)} 61%{transform:translateX(288px)} 68%{transform:translateX(305px)} 87%,100%{transform:translateX(398px)} 90%{opacity:1} 97%,100%{opacity:0} }
+      @keyframes process3 { 0%{opacity:1} 36%{opacity:0} }
+      @keyframes process4 { 0%,61%{opacity:0} 36%{opacity:1} }
+      @keyframes process5 { 0%,97%{opacity:0} 61%{opacity:1} }
+      @keyframes playback6 { 0%{transform:scaleX(0)} 95%,100%{transform:scaleX(1)} }
+  </style>
+  <defs>
+    <clipPath id="frame">
+      <rect x="0" y="0" width="480" height="300" rx="20" fill="#fff" />
+    </clipPath>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#0b1b38"/>
+      <stop offset="1" stop-color="#1f365e"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#1f365e" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#1f365e" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="panel">
+      <rect x="0" y="0" width="440" height="200" rx="14" fill="#fff" />
+    </clipPath>
+    <linearGradient id="beam">
+      <stop stop-color="#bbf6ff" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#c5f8ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="paint" x2="0" y2="1">
+      <stop stop-color="#809ecc"/>
+      <stop offset=".22" stop-color="#ffffff"/>
+      <stop offset=".73" stop-color="#e8ecfa"/>
+      <stop offset="1" stop-color="#7787b5"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect x="0" y="0" width="480" height="300" rx="0" fill="url(#bg)" />
+    <circle cx="385" cy="255" r="225" fill="url(#halo)" />
+    <circle cx="470" cy="298" r="107" fill="none" stroke="#84e8f1" opacity=".12"/>
+    <circle cx="470" cy="298" r="137" fill="none" stroke="#84e8f1" opacity=".12"/>
+    <circle cx="470" cy="298" r="167" fill="none" stroke="#84e8f1" opacity=".12"/>
+    <circle cx="470" cy="298" r="197" fill="none" stroke="#84e8f1" opacity=".12"/>
+    <rect x="18" y="15" width="34" height="34" rx="10" fill="#84e8f1" />
+    <g transform="translate(35 32) scale(0.81)">
+      <path d="M-10 8V3L-7-7H7L10 3V8ZM-10 0H10M-7 4H-5M5 4H7M-9 9V11M9 9V11" fill="none" stroke="#0b1b38" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+    </g>
+    <text x="64" y="41" font-size="26" font-weight="700" fill="#fff" text-anchor="start" letter-spacing="-.65">TrafficFlow</text>
+    <g transform="translate(447 32) scale(0.86)">
+      <path d="M-8 8 8-8M-6-8H8V6" fill="none" stroke="#fff" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" />
+    </g>
+    <g transform="translate(20 280) scale(1)">
+      <rect x="0" y="0" width="440" height="4" rx="2" fill="#ffffff44" />
+      <g class="playback6" transform="scale(.3 1)">
+        <rect x="0" y="0" width="440" height="4" rx="2" fill="#84e8f1" />
+      </g>
+    </g>
+    <g transform="translate(20 64) scale(1)">
+      <g clip-path="url(#panel)">
+        <rect x="0" y="0" width="440" height="200" rx="0" fill="#142541" />
+        <rect x="0" y="58" width="440" height="74" rx="0" fill="#2d405e" />
+        <path d="M0 62H440M0 127H440" fill="none" stroke="#9baccb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M0 95H440" fill="none" stroke="#8190ae" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="14 14"/>
+        <path d="M153 45V145M288 45V145" fill="none" stroke="#b6c9e5" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 6"/>
+        <text x="15" y="33" font-size="18" font-weight="700" fill="#fff" text-anchor="start" >Car 7</text>
+        <text x="153" y="33" font-size="18" font-weight="700" fill="#84e8f1" text-anchor="middle" >Tick 68</text>
+        <text x="288" y="33" font-size="18" font-weight="700" fill="#c0b6ff" text-anchor="middle" >Tick 79</text>
+        <text x="426" y="33" font-size="17" font-weight="700" fill="#fff" text-anchor="end" >Finish</text>
+        <rect x="136" y="47" width="34" height="20" rx="9" fill="#040e24" />
+        <g class="signal1" fill="#ff7261">
+          <circle cx="153" cy="57" r="7" fill="inherit" />
+        </g>
+        <path d="M148 73V119" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+        <rect x="400" y="66" width="6" height="6" rx="0" fill="#cfdbf3" />
+        <rect x="407" y="72" width="6" height="6" rx="0" fill="#cfdbf3" />
+        <rect x="400" y="78" width="6" height="6" rx="0" fill="#cfdbf3" />
+        <rect x="407" y="84" width="6" height="6" rx="0" fill="#cfdbf3" />
+        <rect x="400" y="90" width="6" height="6" rx="0" fill="#cfdbf3" />
+        <rect x="407" y="96" width="6" height="6" rx="0" fill="#cfdbf3" />
+        <rect x="400" y="102" width="6" height="6" rx="0" fill="#cfdbf3" />
+        <rect x="407" y="108" width="6" height="6" rx="0" fill="#cfdbf3" />
+        <rect x="400" y="114" width="6" height="6" rx="0" fill="#cfdbf3" />
+        <rect x="407" y="120" width="6" height="6" rx="0" fill="#cfdbf3" />
+        <g transform="translate(0 94) scale(1)">
+          <g class="vehicle2" transform="translate(118 0)">
+            <g transform="translate(0 0) scale(0.85)">
+              <path fill="url(#beam)" d="M28-14 91-30V-1H28ZM28 14 91 30V1H28Z"/>
+              <rect x="-32" y="-14" width="65" height="35" rx="13" fill="#020a22" opacity=".65"/>
+              <path d="M-21-16H16Q32-15 32-8V8Q32 15 16 16H-21Q-31 16-31 8V-8Q-31-16-21-16Z" fill="url(#paint)"/>
+              <path fill="#203251" d="M-20-11-13-9V9L-20 11Q-25 0-20-11ZM7-9 17-12Q23 0 17 12L7 9ZM-14-13H12L6-10H-10ZM-14 13H12L6 10H-10Z"/>
+              <path stroke="#fff8c9" stroke-width="3.5" stroke-linecap="round" d="M30-6 28-11M30 6 28 11"/>
+              <path stroke="#ff775c" stroke-width="4" stroke-linecap="round" d="M-30-6V-10M-30 6V10"/>
+              <path stroke="#a9bbd8" stroke-width="3.5" stroke-linecap="round" d="M8-15 6-19M8 15 6 19"/>
+            </g>
+          </g>
+        </g>
+        <text x="83" y="178" font-size="18" font-weight="700" fill="#84e8f1" text-anchor="middle" >Process 0</text>
+        <rect x="23" y="143" width="120" height="5" rx="2.5" fill="#354c70" />
+        <g class="process3" >
+          <rect x="23" y="143" width="120" height="5" rx="2.5" fill="#84e8f1" />
+        </g>
+        <text x="220" y="178" font-size="18" font-weight="700" fill="#c0b6ff" text-anchor="middle" >Process 1</text>
+        <rect x="160" y="143" width="120" height="5" rx="2.5" fill="#354c70" />
+        <g class="process4" opacity="0">
+          <rect x="160" y="143" width="120" height="5" rx="2.5" fill="#c0b6ff" />
+        </g>
+        <text x="357" y="178" font-size="18" font-weight="700" fill="#ffc18f" text-anchor="middle" >Process 2</text>
+        <rect x="297" y="143" width="120" height="5" rx="2.5" fill="#354c70" />
+        <g class="process5" opacity="0">
+          <rect x="297" y="143" width="120" height="5" rx="2.5" fill="#ffc18f" />
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

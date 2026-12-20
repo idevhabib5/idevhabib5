@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="237.5" viewBox="-5 -3.125 490 306.25" role="img" aria-labelledby="title desc">
+  <title id="title">AgriX</title>
+  <desc id="desc">Illustrative farm dashboard with a forecast, leaf scan and sample crop prices.</desc>
+  <style>
+      text { font-family: Arial, "Liberation Sans", sans-serif }
+      @media (prefers-reduced-motion: no-preference) {
+        .slide1 { animation: slide1 12.3s cubic-bezier(.33,.08,.2,1) infinite }
+        .slide2 { animation: slide2 12.3s cubic-bezier(.33,.08,.2,1) infinite }
+        .reveal3 { animation: reveal3 12.3s ease-in-out infinite }
+        .fx4 { animation: fx4 12.3s ease-in-out infinite }
+        .fx5 { animation: fx5 12.3s ease-in-out infinite }
+        .fx6 { animation: fx6 12.3s ease-in-out infinite }
+        .intro7 { animation: intro7 12.3s ease-in-out infinite }
+        .reveal8 { animation: reveal8 12.3s ease-in-out infinite }
+        .reveal9 { animation: reveal9 12.3s ease-in-out infinite }
+        .intro10 { animation: intro10 12.3s ease-in-out infinite }
+        .reveal11 { animation: reveal11 12.3s ease-in-out infinite }
+        .reveal12 { animation: reveal12 12.3s ease-in-out infinite }
+      }
+      @keyframes slide1 { 0%,100%{transform:translate(227px,44px)} 32%{transform:translate(278px,44px)} }
+      @keyframes slide2 { 0%,33%,100%{transform:translateY(0)} 49%,65%{transform:translateY(96px)} }
+      @keyframes reveal3 { 0%,44% {opacity:0;transform:translateY(5px)} 48%,63% {opacity:1;transform:translateY(0)} 66%,100% {opacity:0;transform:translateY(0)} }
+      @keyframes fx4 { 0%,66%{transform:scaleX(.05)} 76%,100%{transform:scaleX(1)} }
+      @keyframes fx5 { 0%,66%{transform:scaleX(.05)} 80%,100%{transform:scaleX(1)} }
+      @keyframes fx6 { 0%,66%{transform:scaleX(.05)} 84%,100%{transform:scaleX(1)} }
+      @keyframes intro7 { 0%,30% {opacity:1;transform:translateY(0)} 33%,96% {opacity:0;transform:translateY(-8px)} 100% {opacity:1;transform:translateY(0)} }
+      @keyframes reveal8 { 0%,30% {opacity:0;transform:translateY(10px)} 34%,62% {opacity:1;transform:translateY(0)} 66%,100% {opacity:0;transform:translateY(0)} }
+      @keyframes reveal9 { 0%,62% {opacity:0;transform:translateY(10px)} 66%,96% {opacity:1;transform:translateY(0)} 100% {opacity:0;transform:translateY(0)} }
+      @keyframes intro10 { 0%,30% {opacity:1;transform:translateY(0)} 33%,96% {opacity:0;transform:translateY(0px)} 100% {opacity:1;transform:translateY(0)} }
+      @keyframes reveal11 { 0%,30% {opacity:0;transform:translateY(0px)} 34%,62% {opacity:1;transform:translateY(0)} 66%,100% {opacity:0;transform:translateY(0)} }
+      @keyframes reveal12 { 0%,62% {opacity:0;transform:translateY(0px)} 66%,96% {opacity:1;transform:translateY(0)} 100% {opacity:0;transform:translateY(0)} }
+  </style>
+  <defs>
+    <clipPath id="frame">
+      <rect x="0" y="0" width="480" height="300" rx="20" fill="#fff" />
+    </clipPath>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#173820"/>
+      <stop offset="1" stop-color="#416739"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#416739" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#416739" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="panel">
+      <rect x="0" y="0" width="440" height="200" rx="14" fill="#fff" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect x="0" y="0" width="480" height="300" rx="0" fill="url(#bg)" />
+    <circle cx="385" cy="255" r="225" fill="url(#halo)" />
+    <circle cx="470" cy="298" r="107" fill="none" stroke="#c5f378" opacity=".12"/>
+    <circle cx="470" cy="298" r="137" fill="none" stroke="#c5f378" opacity=".12"/>
+    <circle cx="470" cy="298" r="167" fill="none" stroke="#c5f378" opacity=".12"/>
+    <circle cx="470" cy="298" r="197" fill="none" stroke="#c5f378" opacity=".12"/>
+    <rect x="18" y="15" width="34" height="34" rx="10" fill="#c5f378" />
+    <g transform="translate(35 32) scale(0.81)">
+      <path d="M12-12C0-9-15-9-8 7 6 16 12 4 12-12ZM-12 12 4-3" fill="none" stroke="#173820" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+    </g>
+    <text x="64" y="41" font-size="26" font-weight="700" fill="#fff" text-anchor="start" letter-spacing="-.65">AgriX</text>
+    <g transform="translate(447 32) scale(0.86)">
+      <path d="M-8 8 8-8M-6-8H8V6" fill="none" stroke="#fff" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" />
+    </g>
+    <g transform="translate(20 280) scale(1)">
+      <rect x="0" y="0" width="142.67" height="4" rx="2" fill="#ffffff44" />
+      <g class="intro10" >
+        <rect x="0" y="0" width="142.67" height="4" rx="2" fill="#c5f378" />
+      </g>
+    </g>
+    <g transform="translate(168.67 280) scale(1)">
+      <rect x="0" y="0" width="142.67" height="4" rx="2" fill="#ffffff44" />
+      <g class="reveal11" opacity="0">
+        <rect x="0" y="0" width="142.67" height="4" rx="2" fill="#c5f378" />
+      </g>
+    </g>
+    <g transform="translate(317.34 280) scale(1)">
+      <rect x="0" y="0" width="142.67" height="4" rx="2" fill="#ffffff44" />
+      <g class="reveal12" opacity="0">
+        <rect x="0" y="0" width="142.67" height="4" rx="2" fill="#c5f378" />
+      </g>
+    </g>
+    <g transform="translate(20 64) scale(1)">
+      <g clip-path="url(#panel)">
+        <rect x="0" y="0" width="440" height="200" rx="0" fill="#fff" />
+        <g class="intro7" >
+          <rect x="0" y="0" width="440" height="200" rx="0" fill="#d6ebfa" />
+          <circle cx="345" cy="56" r="33" fill="#ffce5a" />
+          <path d="M0 127Q85 81 175 107T442 79V202H0Z" fill="#78ad81" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+          <path d="M0 140Q116 97 240 119T440 98V200H0Z" fill="#99ca63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+          <path d="M0 119Q93 111 262 153T442 127V201H0Z" fill="#699e3c" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+          <path d="M360 200Q315 168 159 126Q290 169 320 200Z" fill="#bed969" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+          <path d="M278 200Q265 168 159 126Q240 169 238 200Z" fill="#39794a" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+          <path d="M196 200Q215 168 159 126Q190 169 156 200Z" fill="#bed969" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+          <path d="M114 200Q165 168 159 126Q140 169 74 200Z" fill="#39794a" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+          <path d="M32 200Q115 168 159 126Q90 169 -8 200Z" fill="#bed969" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+          <path d="M-50 200Q65 168 159 126Q40 169 -90 200Z" fill="#39794a" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+          <path d="M-132 200Q15 168 159 126Q-10 169 -172 200Z" fill="#bed969" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+          <path d="M293 139V109L313 94 333 109V139Z" fill="#f9ecbd" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+          <rect x="307" y="120" width="12" height="19" rx="1" fill="#a94c2b" />
+          <path d="M288 110l25-20 25 20" fill="none" stroke="#a74726" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+          <g transform="translate(360 133) scale(1)">
+            <path d="M0-29V3" fill="none" stroke="#734e26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M-11-7Q-15-21 0-48Q15-20 11-7Q0 0-11-7Z" fill="#245c35" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+          </g>
+          <g transform="translate(385 128) scale(1)">
+            <path d="M0-29V3" fill="none" stroke="#734e26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M-11-7Q-15-21 0-48Q15-20 11-7Q0 0-11-7Z" fill="#498034" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+          </g>
+          <g transform="translate(410 123) scale(1)">
+            <path d="M0-29V3" fill="none" stroke="#734e26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M-11-7Q-15-21 0-48Q15-20 11-7Q0 0-11-7Z" fill="#245c35" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+          </g>
+          <text x="22" y="35" font-size="21" font-weight="700" fill="#173820" text-anchor="start" >Farm forecast</text>
+          <text x="18" y="91" font-size="49" font-weight="700" fill="#173820" text-anchor="start" >26°C</text>
+          <text x="167" y="85" font-size="21" font-weight="600" fill="#173820" text-anchor="start" >Sunny</text>
+          <g class="slide1" transform="translate(263 44)">
+            <circle cx="0" cy="0" r="15" fill="#fff" />
+            <circle cx="22" cy="-8" r="21" fill="#fff" />
+            <circle cx="46" cy="1" r="15" fill="#fff" />
+            <rect x="0" y="0" width="47" height="16" rx="1" fill="#fff" />
+          </g>
+        </g>
+        <g class="reveal8" opacity="0">
+          <rect x="0" y="0" width="440" height="47" rx="0" fill="#eef7e7" />
+          <text x="18" y="31" font-size="21" font-weight="700" fill="#173820" text-anchor="start" >Crop health</text>
+          <text x="422" y="30" font-size="17" font-weight="600" fill="#173820" text-anchor="end" >Wheat</text>
+          <g transform="translate(86 122) scale(1)">
+            <path d="M36-51C-25-40-68-11-20 32 27 45 49 9 36-51Z" fill="#82bf56" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M-41 52 20-23M-12 24-18-7M0 10 23 8" fill="none" stroke="#37783b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+            <circle cx="18" cy="-8" r="5" fill="#e2c24a" />
+            <circle cx="-31" cy="0" r="4" fill="#ead044" />
+          </g>
+          <g class="slide2" >
+            <path d="M27 70H141" fill="none" stroke="#09623c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+          </g>
+          <text x="158" y="99" font-size="25" font-weight="700" fill="#173820" text-anchor="start" >Field scan</text>
+          <text x="158" y="129" font-size="20" font-weight="500" fill="#53657a" text-anchor="start" >Check leaf color</text>
+          <g class="reveal3" >
+            <rect x="158" y="143" width="212" height="36" rx="18" fill="#fff0c4" />
+            <text x="264" y="166.95" font-size="17" font-weight="700" fill="#755713" text-anchor="middle" >Review nutrients</text>
+          </g>
+        </g>
+        <g class="reveal9" opacity="0">
+          <rect x="0" y="0" width="440" height="47" rx="0" fill="#eef7e7" />
+          <text x="18" y="31" font-size="21" font-weight="700" fill="#173820" text-anchor="start" >Market prices</text>
+          <text x="422" y="30" font-size="17" font-weight="600" fill="#173820" text-anchor="end" >PKR / 40 kg</text>
+          <text x="20" y="82" font-size="19" font-weight="600" fill="#173820" text-anchor="start" >Wheat</text>
+          <rect x="110" y="66" width="217" height="18" rx="6" fill="#edf4e7" />
+          <g transform="translate(110 66) scale(1)">
+            <g class="fx4" >
+              <rect x="0" y="0" width="158" height="18" rx="6" fill="#37783b" />
+            </g>
+          </g>
+          <text x="418" y="82" font-size="20" font-weight="700" fill="#173820" text-anchor="end" >3,200</text>
+          <text x="20" y="124" font-size="19" font-weight="600" fill="#173820" text-anchor="start" >Rice</text>
+          <rect x="110" y="108" width="217" height="18" rx="6" fill="#edf4e7" />
+          <g transform="translate(110 108) scale(1)">
+            <g class="fx5" >
+              <rect x="0" y="0" width="208" height="18" rx="6" fill="#669f40" />
+            </g>
+          </g>
+          <text x="418" y="124" font-size="20" font-weight="700" fill="#173820" text-anchor="end" >4,200</text>
+          <text x="20" y="166" font-size="19" font-weight="600" fill="#173820" text-anchor="start" >Maize</text>
+          <rect x="110" y="150" width="217" height="18" rx="6" fill="#edf4e7" />
+          <g transform="translate(110 150) scale(1)">
+            <g class="fx6" >
+              <rect x="0" y="0" width="121" height="18" rx="6" fill="#9dc34d" />
+            </g>
+          </g>
+          <text x="418" y="166" font-size="20" font-weight="700" fill="#173820" text-anchor="end" >2,450</text>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -12,72 +12,94 @@
   <a href="mailto:idrhabib5@gmail.com">Email</a>
 </p>
 
-I build web apps for small businesses and students. At **MicroKosm**, I built reusable React components and integrated Supabase Auth with PostgreSQL. My team took **first place** among **120+ teams** in a national full-stack competition.
+I build web apps for small businesses and students. At **MicroKosm**, I helped build [UniVerse](https://uni-verse-livid.vercel.app/).
 
-## Selected projects
+## Featured projects
 
-**[Campaignly.AI](https://campaignlyai.ihabib.tech/)** · `Next.js` `Prisma` · [Source](https://github.com/idevhabib5/CampaignlyAI)\
-Local businesses can draft Facebook and Instagram ads, organize leads and plan WhatsApp follow-ups in one workspace.
+<a href="https://campaignlyai.ihabib.tech/">
+  <picture>
+    <source media="(max-width: 767px) and (prefers-reduced-motion: reduce)" srcset="./assets/demos/campaignly-mobile.png">
+    <source media="(max-width: 767px)" srcset="./assets/demos/campaignly-mobile.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/demos/campaignly.png">
+    <img src="./assets/demos/campaignly.svg" width="100%" alt="Campaignly.AI demo. Turn a gym offer into an ad, capture a lead with consent and reply on WhatsApp.">
+  </picture>
+</a>
 
-**[Housify](https://housify.live/)** · `Next.js` `Supabase` · [Map](https://housify.live/maps)\
-Buyers and renters can compare properties across Pakistan, explore [area guides](https://housify.live/area-guides) and contact listing agents.
+**[Campaignly.AI](https://campaignlyai.ihabib.tech/)** · [Source](https://github.com/idevhabib5/CampaignlyAI) · `Next.js` `Prisma`
 
-**[UniVerse](https://uni-verse-livid.vercel.app/)** · `React` `TypeScript` · [Source](https://github.com/idevhabib5/UniVerse)\
-At MicroKosm, I helped build a space for students across universities to form study groups, chat and share resources.
+<a href="https://housify.live/">
+  <picture>
+    <source media="(max-width: 767px) and (prefers-reduced-motion: reduce)" srcset="./assets/demos/housify-mobile.png">
+    <source media="(max-width: 767px)" srcset="./assets/demos/housify-mobile.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/demos/housify.png">
+    <img src="./assets/demos/housify.svg" width="100%" alt="Housify demo. Filter Islamabad rentals by budget, explore map pins and open a sample G-11 apartment.">
+  </picture>
+</a>
 
-**[Roshan Rozgar](https://roshan-rozgar-rho.vercel.app/)** · `Gemini` `Socket.IO` · [Source](https://github.com/idevhabib5/ROSHAN-ROZGAR)\
-People in Islamabad can find nearby tradespeople by voice. The interface supports Urdu, Roman Urdu and English.
+**[Housify](https://housify.live/)** · [Map](https://housify.live/maps) · [Area guides](https://housify.live/area-guides) · `Supabase`
 
-**[LexiRecall](https://lexirecall-xj43.vercel.app/learn)** · `Supabase` · [733 entries](https://lexirecall-xj43.vercel.app/book)\
-Students use illustrations to tell *accept* from *except*, then write sentences and rate their recall.
+## More demos
 
-**[AgriX](https://www.linkedin.com/feed/update/urn:li:activity:7392267146820608000/)** · **3rd of 55 teams** · COMSATS Web Innovation Hackathon\
-Our team built a platform where farmers could check forecasts, compare produce prices and ask other growers for advice.
-
-**[CUI Registration](https://cui-registration.vercel.app/)** · `TypeScript` `Zod` · [Source](https://github.com/idevhabib5/Cui-Registration)\
-Students can share a filtered course catalog with a single URL. In the [updated demo](https://assignment4-five-black.vercel.app/), I added [API validation and rate limiting](https://github.com/idevhabib5/Advanced-web-assignment-04).
-
-## Inside TrafficFlow
-
-I built a C++ simulator to study how road closures and signal timing affect traffic. I used MPI to divide the road network among processes and OpenMP to update vehicles in parallel. [Project overview](https://traffic-simulator-zeta.vercel.app/)
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/trafficflow.png">
-  <img src="./assets/trafficflow.svg" width="100%" alt="Educational simulation with synthetic traffic. Vehicle 7 waits at a red light. Process 1 takes over at tick 68, then process 2 at tick 79. The animation shortens the wait.">
-</picture>
-
-In this test, vehicle 7 waits at a red light, then crosses two process boundaries. I compared the four-process run with a single-process baseline. The simulation states matched at **all 300 steps**.
-
-## More projects
+<p align="center">
+  <a href="https://uni-verse-livid.vercel.app/">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/demos/universe.png">
+      <img src="./assets/demos/universe.svg" width="380" alt="UniVerse. Join a study group, share notes and discuss them with classmates.">
+    </picture>
+  </a>
+  <a href="https://roshan-rozgar-rho.vercel.app/">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/demos/roshan-rozgar.png">
+      <img src="./assets/demos/roshan-rozgar.svg" width="380" alt="Roshan Rozgar. Request a plumber by voice, find a nearby worker and ask for a visit.">
+    </picture>
+  </a>
+  <a href="https://lexirecall-xj43.vercel.app/learn">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/demos/lexirecall.png">
+      <img src="./assets/demos/lexirecall.svg" width="380" alt="LexiRecall. Compare illustrated word pairs and practice choosing the right word.">
+    </picture>
+  </a>
+  <a href="https://www.linkedin.com/feed/update/urn:li:activity:7392267146820608000/">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/demos/agrix.png">
+      <img src="./assets/demos/agrix.svg" width="380" alt="AgriX hackathon post. An illustrative dashboard shows the forecast, crop health and sample market prices.">
+    </picture>
+  </a>
+  <a href="https://cui-registration.vercel.app/">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/demos/cui-registration.png">
+      <img src="./assets/demos/cui-registration.svg" width="380" alt="CUI Registration demo. Filter courses, check seats and validate a student email.">
+    </picture>
+  </a>
+  <a href="https://traffic-simulator-zeta.vercel.app/">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/demos/trafficflow.png">
+      <img src="./assets/demos/trafficflow.svg" width="380" alt="TrafficFlow overview. Synthetic traffic simulation with MPI. The car crosses process boundaries at ticks 68 and 79.">
+    </picture>
+  </a>
+</p>
 
 <details>
-<summary><strong>Web apps and prototypes</strong></summary>
+<summary><strong>Source code and project highlights</strong></summary>
 
-- [LeadSense](https://github.com/idevhabib5/LeadSense) imports leads from CSV files, scores them with rules and helps teams send personalized emails.
-- [SocialScout](https://www.linkedin.com/feed/update/urn:li:activity:7399004523794452480/) is a React and Firebase prototype that matches business keywords to sample discussions.
-- **Terzo.ai** combines streaming text generation with Stripe subscriptions. [Portfolio entry](https://ihabib.tech/#projects)
-- [SmartCart](https://smart-cart-mtp9.vercel.app/) pairs a React storefront with a product management dashboard built on Express and MongoDB. [Source](https://github.com/idevhabib5/Smart-Cart)
-- [Yaaran Thread](https://yaaran-thread.vercel.app/) is a storefront for handmade crochet and custom orders. [Source](https://github.com/idevhabib5/Yaaran-Thread)
-- [Mr Puff](https://www.mrpuff.store/) is an online store with product filters, brand collections and a shopping cart.
-- [Course registration API](https://github.com/idevhabib5/lab14) uses Express and MongoDB. [GitHub Actions](https://github.com/idevhabib5/lab14/actions/runs/50279463990) runs the Jest and Newman tests.
+- [UniVerse](https://github.com/idevhabib5/UniVerse) · Cross-campus study groups at MicroKosm · `React` `TypeScript`
+- [Roshan Rozgar](https://github.com/idevhabib5/ROSHAN-ROZGAR) · Voice search in Roman Urdu · `Gemini` `Socket.IO`
+- [LexiRecall](https://lexirecall-xj43.vercel.app/book) · 733 vocabulary entries · `Next.js` `Supabase`
+- [AgriX](https://www.linkedin.com/feed/update/urn:li:activity:7392267146820608000/) · 3rd of 55 teams at the COMSATS Web Innovation Hackathon
+- [CUI Registration](https://github.com/idevhabib5/Cui-Registration) · [Updated demo](https://assignment4-five-black.vercel.app/) · [API validation and rate limiting](https://github.com/idevhabib5/Advanced-web-assignment-04)
+- [TrafficFlow](https://traffic-simulator-zeta.vercel.app/) · The four-process test matched the single-process run at all 300 steps. [View the handoffs](./assets/trafficflow.svg) · `C++` `MPI` `OpenMP`
+
+My team placed **first among 120+ teams** in a national full-stack competition.
 
 </details>
 
 <details>
-<summary><strong>Java, databases and algorithms</strong></summary>
+<summary><strong>Other projects</strong></summary>
 
-- [University Management System](https://github.com/idevhabib5/University-Management-System) uses Java Swing to manage university records.
-- [Voting System](https://github.com/idevhabib5/Voting-System) records votes in MySQL and displays results in a Swing interface.
-- [Zoo Management System](https://github.com/idevhabib5/Zoo) models zoo operations with Java classes.
-- [BMI Calculator](https://github.com/idevhabib5/BMI-Calculator) accepts both metric and imperial measurements.
-- My [LinkedIn projects](https://www.linkedin.com/in/habiburrehmannn/details/projects/) also include **Smart Route Finder**, a shortest-path application, and a **To-Do List** built with Spring Boot.
+**Web apps** · [LeadSense](https://github.com/idevhabib5/LeadSense) · [SocialScout](https://www.linkedin.com/feed/update/urn:li:activity:7399004523794452480/) · [Terzo.ai portfolio entry](https://ihabib.tech/#projects) · [SmartCart](https://smart-cart-mtp9.vercel.app/) ([source](https://github.com/idevhabib5/Smart-Cart)) · [Yaaran Thread](https://yaaran-thread.vercel.app/) ([source](https://github.com/idevhabib5/Yaaran-Thread)) · [Mr Puff](https://www.mrpuff.store/) · [Course registration API](https://github.com/idevhabib5/lab14) ([tests](https://github.com/idevhabib5/lab14/actions/runs/50279463990))
+
+**Java and algorithms** · [University Management System](https://github.com/idevhabib5/University-Management-System) · [Voting System](https://github.com/idevhabib5/Voting-System) · [Zoo Management System](https://github.com/idevhabib5/Zoo) · [BMI Calculator](https://github.com/idevhabib5/BMI-Calculator) · [Smart Route Finder and To-Do List](https://www.linkedin.com/in/habiburrehmannn/details/projects/)
 
 </details>
 
-## Tools I use
-
-- **Web** · TypeScript, React, Next.js, Tailwind CSS
-- **APIs and data** · Node.js, Express, PostgreSQL, Supabase, MongoDB, Firebase
-- **Systems** · C++, Java, Python, MPI, OpenMP, Docker, Kubernetes
-
-I’m open to full-time roles, freelance projects and collaborations. [Get in touch](mailto:idrhabib5@gmail.com).
+Open to full-time roles, freelance work and collaborations. [Get in touch](mailto:idrhabib5@gmail.com).

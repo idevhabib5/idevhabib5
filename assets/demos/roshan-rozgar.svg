@@ -1,0 +1,360 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="237.5" viewBox="-5 -3.125 490 306.25" role="img" aria-labelledby="title desc">
+  <title id="title">Roshan Rozgar</title>
+  <desc id="desc">Ask for a plumber by voice, find a nearby worker and request a visit.</desc>
+  <style>
+      text { font-family: Arial, "Liberation Sans", sans-serif }
+      @media (prefers-reduced-motion: no-preference) {
+        #type1 { animation: type1 11.8s steps(15,end) infinite }
+        .fx2 { animation: fx2 11.8s ease-in-out infinite }
+        .fx3 { animation: fx3 11.8s ease-in-out infinite }
+        .fx4 { animation: fx4 11.8s ease-in-out infinite }
+        .fx5 { animation: fx5 11.8s ease-in-out infinite }
+        .fx6 { animation: fx6 11.8s ease-in-out infinite }
+        .fx7 { animation: fx7 11.8s ease-in-out infinite }
+        .fx8 { animation: fx8 11.8s ease-in-out infinite }
+        .fx9 { animation: fx9 11.8s ease-in-out infinite }
+        .fx10 { animation: fx10 11.8s ease-in-out infinite }
+        .fx11 { animation: fx11 11.8s ease-in-out infinite }
+        .fx12 { animation: fx12 11.8s ease-in-out infinite }
+        .fx13 { animation: fx13 11.8s ease-in-out infinite }
+        .fx14 { animation: fx14 11.8s ease-in-out infinite }
+        .fx15 { animation: fx15 11.8s ease-in-out infinite }
+        .fx16 { animation: fx16 11.8s ease-in-out infinite }
+        .fx17 { animation: fx17 11.8s ease-in-out infinite }
+        .fx18 { animation: fx18 11.8s ease-in-out infinite }
+        .fx19 { animation: fx19 11.8s ease-in-out infinite }
+        .fx20 { animation: fx20 11.8s ease-in-out infinite }
+        .fx21 { animation: fx21 11.8s ease-in-out infinite }
+        .fx22 { animation: fx22 11.8s ease-in-out infinite }
+        .fx23 { animation: fx23 11.8s ease-in-out infinite }
+        .fx24 { animation: fx24 11.8s ease-in-out infinite }
+        .fx25 { animation: fx25 11.8s ease-in-out infinite }
+        .fx26 { animation: fx26 11.8s ease-in-out infinite }
+        .fx27 { animation: fx27 11.8s ease-in-out infinite }
+        .fx28 { animation: fx28 11.8s ease-in-out infinite }
+        .fx29 { animation: fx29 11.8s ease-in-out infinite }
+        .click30 { animation: click30 11.8s ease-out infinite }
+        .pointer31 { animation: pointer31 11.8s cubic-bezier(.43,.02,.18,1) infinite }
+        .click32 { animation: click32 11.8s ease-out infinite }
+        .reveal33 { animation: reveal33 11.8s ease-in-out infinite }
+        .reveal34 { animation: reveal34 11.8s ease-in-out infinite }
+        .reveal35 { animation: reveal35 11.8s ease-in-out infinite }
+        .intro36 { animation: intro36 11.8s ease-in-out infinite }
+        .reveal37 { animation: reveal37 11.8s ease-in-out infinite }
+        .reveal38 { animation: reveal38 11.8s ease-in-out infinite }
+        .intro39 { animation: intro39 11.8s ease-in-out infinite }
+        .reveal40 { animation: reveal40 11.8s ease-in-out infinite }
+        .reveal41 { animation: reveal41 11.8s ease-in-out infinite }
+      }
+      @keyframes type1 { 0%,2% {transform:scaleX(0)} 17%,100% {transform:scaleX(1)} }
+      @keyframes fx2 { 0%,29%,100%{transform:scaleY(.35)} 5%,22%{transform:scaleY(0.9)} 10%{transform:scaleY(.45)} }
+      @keyframes fx3 { 0%,29%,100%{transform:scaleY(.35)} 8%,22%{transform:scaleY(1.5)} 13%{transform:scaleY(.45)} }
+      @keyframes fx4 { 0%,29%,100%{transform:scaleY(.35)} 12%,22%{transform:scaleY(0.4)} 16%{transform:scaleY(.45)} }
+      @keyframes fx5 { 0%,29%,100%{transform:scaleY(.35)} 16%,22%{transform:scaleY(1.1)} 20%{transform:scaleY(.45)} }
+      @keyframes fx6 { 0%,29%,100%{transform:scaleY(.35)} 5%,22%{transform:scaleY(1.8)} 10%{transform:scaleY(.45)} }
+      @keyframes fx7 { 0%,29%,100%{transform:scaleY(.35)} 8%,22%{transform:scaleY(0.65)} 13%{transform:scaleY(.45)} }
+      @keyframes fx8 { 0%,29%,100%{transform:scaleY(.35)} 12%,22%{transform:scaleY(0.9)} 16%{transform:scaleY(.45)} }
+      @keyframes fx9 { 0%,29%,100%{transform:scaleY(.35)} 16%,22%{transform:scaleY(1.5)} 20%{transform:scaleY(.45)} }
+      @keyframes fx10 { 0%,29%,100%{transform:scaleY(.35)} 5%,22%{transform:scaleY(0.4)} 10%{transform:scaleY(.45)} }
+      @keyframes fx11 { 0%,29%,100%{transform:scaleY(.35)} 8%,22%{transform:scaleY(1.1)} 13%{transform:scaleY(.45)} }
+      @keyframes fx12 { 0%,29%,100%{transform:scaleY(.35)} 12%,22%{transform:scaleY(1.8)} 16%{transform:scaleY(.45)} }
+      @keyframes fx13 { 0%,29%,100%{transform:scaleY(.35)} 16%,22%{transform:scaleY(0.65)} 20%{transform:scaleY(.45)} }
+      @keyframes fx14 { 0%,29%,100%{transform:scaleY(.35)} 5%,22%{transform:scaleY(0.9)} 10%{transform:scaleY(.45)} }
+      @keyframes fx15 { 0%,29%,100%{transform:scaleY(.35)} 8%,22%{transform:scaleY(1.5)} 13%{transform:scaleY(.45)} }
+      @keyframes fx16 { 0%,29%,100%{transform:scaleY(.35)} 12%,22%{transform:scaleY(0.4)} 16%{transform:scaleY(.45)} }
+      @keyframes fx17 { 0%,29%,100%{transform:scaleY(.35)} 16%,22%{transform:scaleY(1.1)} 20%{transform:scaleY(.45)} }
+      @keyframes fx18 { 0%,29%,100%{transform:scaleY(.35)} 5%,22%{transform:scaleY(1.8)} 10%{transform:scaleY(.45)} }
+      @keyframes fx19 { 0%,29%,100%{transform:scaleY(.35)} 8%,22%{transform:scaleY(0.65)} 13%{transform:scaleY(.45)} }
+      @keyframes fx20 { 0%,29%,100%{transform:scaleY(.35)} 12%,22%{transform:scaleY(0.9)} 16%{transform:scaleY(.45)} }
+      @keyframes fx21 { 0%,29%,100%{transform:scaleY(.35)} 16%,22%{transform:scaleY(1.5)} 20%{transform:scaleY(.45)} }
+      @keyframes fx22 { 0%,29%,100%{transform:scaleY(.35)} 5%,22%{transform:scaleY(0.4)} 10%{transform:scaleY(.45)} }
+      @keyframes fx23 { 0%,29%,100%{transform:scaleY(.35)} 8%,22%{transform:scaleY(1.1)} 13%{transform:scaleY(.45)} }
+      @keyframes fx24 { 0%,29%,100%{transform:scaleY(.35)} 12%,22%{transform:scaleY(1.8)} 16%{transform:scaleY(.45)} }
+      @keyframes fx25 { 0%,29%,100%{transform:scaleY(.35)} 16%,22%{transform:scaleY(0.65)} 20%{transform:scaleY(.45)} }
+      @keyframes fx26 { 0%,29%,100%{transform:scaleY(.35)} 5%,22%{transform:scaleY(0.9)} 10%{transform:scaleY(.45)} }
+      @keyframes fx27 { 0%,29%,100%{transform:scaleY(.35)} 8%,22%{transform:scaleY(1.5)} 13%{transform:scaleY(.45)} }
+      @keyframes fx28 { 0%,29%,100%{transform:scaleY(.35)} 12%,22%{transform:scaleY(0.4)} 16%{transform:scaleY(.45)} }
+      @keyframes fx29 { 0%,29%,100%{transform:scaleY(.35)} 16%,22%{transform:scaleY(1.1)} 20%{transform:scaleY(.45)} }
+      @keyframes click30 { 0%,3% {transform:scale(.25);opacity:0} 4% {opacity:1} 9%,100% {transform:scale(1.7);opacity:0} }
+      @keyframes pointer31 { 0% {transform:translate(400px,192px) scale(0.74);opacity:0} 47% {transform:translate(396px,192px) scale(0.74);opacity:0} 55% {transform:translate(342px,165px) scale(0.74);opacity:1} 57% {transform:translate(342px,165px) scale(0.52);opacity:1} 59% {transform:translate(342px,165px) scale(0.74);opacity:1} 62% {transform:translate(342px,165px) scale(0.74);opacity:0} 100% {transform:translate(342px,165px) scale(0.74);opacity:0} }
+      @keyframes click32 { 0%,56% {transform:scale(.25);opacity:0} 57% {opacity:1} 62%,100% {transform:scale(1.7);opacity:0} }
+      @keyframes reveal33 { 0%,66% {opacity:0;transform:translateY(4px)} 72%,89% {opacity:1;transform:translateY(0)} 95%,100% {opacity:0;transform:translateY(0)} }
+      @keyframes reveal34 { 0%,69% {opacity:0;transform:translateY(4px)} 75%,89% {opacity:1;transform:translateY(0)} 95%,100% {opacity:0;transform:translateY(0)} }
+      @keyframes reveal35 { 0%,72% {opacity:0;transform:translateY(4px)} 78%,89% {opacity:1;transform:translateY(0)} 95%,100% {opacity:0;transform:translateY(0)} }
+      @keyframes intro36 { 0%,30% {opacity:1;transform:translateY(0)} 33%,96% {opacity:0;transform:translateY(-8px)} 100% {opacity:1;transform:translateY(0)} }
+      @keyframes reveal37 { 0%,30% {opacity:0;transform:translateY(10px)} 34%,62% {opacity:1;transform:translateY(0)} 66%,100% {opacity:0;transform:translateY(0)} }
+      @keyframes reveal38 { 0%,62% {opacity:0;transform:translateY(10px)} 66%,96% {opacity:1;transform:translateY(0)} 100% {opacity:0;transform:translateY(0)} }
+      @keyframes intro39 { 0%,30% {opacity:1;transform:translateY(0)} 33%,96% {opacity:0;transform:translateY(0px)} 100% {opacity:1;transform:translateY(0)} }
+      @keyframes reveal40 { 0%,30% {opacity:0;transform:translateY(0px)} 34%,62% {opacity:1;transform:translateY(0)} 66%,100% {opacity:0;transform:translateY(0)} }
+      @keyframes reveal41 { 0%,62% {opacity:0;transform:translateY(0px)} 66%,96% {opacity:1;transform:translateY(0)} 100% {opacity:0;transform:translateY(0)} }
+  </style>
+  <defs>
+    <clipPath id="frame">
+      <rect x="0" y="0" width="480" height="300" rx="20" fill="#fff" />
+    </clipPath>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#073e30"/>
+      <stop offset="1" stop-color="#116b58"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#116b58" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#116b58" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="panel">
+      <rect x="0" y="0" width="440" height="200" rx="14" fill="#fff" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect x="0" y="0" width="480" height="300" rx="0" fill="url(#bg)" />
+    <circle cx="385" cy="255" r="225" fill="url(#halo)" />
+    <circle cx="470" cy="298" r="107" fill="none" stroke="#f9cb69" opacity=".12"/>
+    <circle cx="470" cy="298" r="137" fill="none" stroke="#f9cb69" opacity=".12"/>
+    <circle cx="470" cy="298" r="167" fill="none" stroke="#f9cb69" opacity=".12"/>
+    <circle cx="470" cy="298" r="197" fill="none" stroke="#f9cb69" opacity=".12"/>
+    <rect x="18" y="15" width="34" height="34" rx="10" fill="#f9cb69" />
+    <g transform="translate(35 32) scale(0.81)">
+      <path d="M-5-9A5 5 0 0 1 5-9V0A5 5 0 0 1-5 0ZM-10-1A10 10 0 0 0 10-1M0 9V14M-4 14H4" fill="none" stroke="#073e30" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+    </g>
+    <text x="64" y="41" font-size="26" font-weight="700" fill="#fff" text-anchor="start" letter-spacing="-.65">Roshan Rozgar</text>
+    <g transform="translate(447 32) scale(0.86)">
+      <path d="M-8 8 8-8M-6-8H8V6" fill="none" stroke="#fff" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" />
+    </g>
+    <g transform="translate(20 280) scale(1)">
+      <rect x="0" y="0" width="142.67" height="4" rx="2" fill="#ffffff44" />
+      <g class="intro39" >
+        <rect x="0" y="0" width="142.67" height="4" rx="2" fill="#f9cb69" />
+      </g>
+    </g>
+    <g transform="translate(168.67 280) scale(1)">
+      <rect x="0" y="0" width="142.67" height="4" rx="2" fill="#ffffff44" />
+      <g class="reveal40" opacity="0">
+        <rect x="0" y="0" width="142.67" height="4" rx="2" fill="#f9cb69" />
+      </g>
+    </g>
+    <g transform="translate(317.34 280) scale(1)">
+      <rect x="0" y="0" width="142.67" height="4" rx="2" fill="#ffffff44" />
+      <g class="reveal41" opacity="0">
+        <rect x="0" y="0" width="142.67" height="4" rx="2" fill="#f9cb69" />
+      </g>
+    </g>
+    <g transform="translate(20 64) scale(1)">
+      <g clip-path="url(#panel)">
+        <rect x="0" y="0" width="440" height="200" rx="0" fill="#fff" />
+        <g class="intro36" >
+          <rect x="0" y="0" width="440" height="47" rx="0" fill="#eaf8ef" />
+          <text x="18" y="31" font-size="21" font-weight="700" fill="#073e30" text-anchor="start" >Voice search</text>
+          <text x="422" y="30" font-size="17" font-weight="600" fill="#073e30" text-anchor="end" >Roman Urdu</text>
+          <circle cx="70" cy="122" r="38" fill="#08795d" />
+          <g transform="translate(70 122) scale(1.32)">
+            <path d="M-5-9A5 5 0 0 1 5-9V0A5 5 0 0 1-5 0ZM-10-1A10 10 0 0 0 10-1M0 9V14M-4 14H4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+          </g>
+          <g transform="translate(128 106) scale(1)">
+            <clipPath id="masktype1">
+              <rect x="0" y="-26" width="257" height="36.4" rx="0" fill="#fff" id="type1"/>
+            </clipPath>
+            <text x="0" y="0" font-size="26" font-weight="700" fill="#073e30" text-anchor="start" clip-path="url(#masktype1)">Plumber chahiye</text>
+          </g>
+          <g transform="translate(130 144) scale(1)">
+            <g class="fx2" >
+              <rect x="-3" y="-11" width="6" height="22" rx="3" fill="#eaa531" />
+            </g>
+          </g>
+          <g transform="translate(140 144) scale(1)">
+            <g class="fx3" >
+              <rect x="-3" y="-11" width="6" height="22" rx="3" fill="#08795d" />
+            </g>
+          </g>
+          <g transform="translate(150 144) scale(1)">
+            <g class="fx4" >
+              <rect x="-3" y="-11" width="6" height="22" rx="3" fill="#08795d" />
+            </g>
+          </g>
+          <g transform="translate(160 144) scale(1)">
+            <g class="fx5" >
+              <rect x="-3" y="-11" width="6" height="22" rx="3" fill="#08795d" />
+            </g>
+          </g>
+          <g transform="translate(170 144) scale(1)">
+            <g class="fx6" >
+              <rect x="-3" y="-11" width="6" height="22" rx="3" fill="#eaa531" />
+            </g>
+          </g>
+          <g transform="translate(180 144) scale(1)">
+            <g class="fx7" >
+              <rect x="-3" y="-11" width="6" height="22" rx="3" fill="#08795d" />
+            </g>
+          </g>
+          <g transform="translate(190 144) scale(1)">
+            <g class="fx8" >
+              <rect x="-3" y="-11" width="6" height="22" rx="3" fill="#08795d" />
+            </g>
+          </g>
+          <g transform="translate(200 144) scale(1)">
+            <g class="fx9" >
+              <rect x="-3" y="-11" width="6" height="22" rx="3" fill="#08795d" />
+            </g>
+          </g>
+          <g transform="translate(210 144) scale(1)">
+            <g class="fx10" >
+              <rect x="-3" y="-11" width="6" height="22" rx="3" fill="#eaa531" />
+            </g>
+          </g>
+          <g transform="translate(220 144) scale(1)">
+            <g class="fx11" >
+              <rect x="-3" y="-11" width="6" height="22" rx="3" fill="#08795d" />
+            </g>
+          </g>
+          <g transform="translate(230 144) scale(1)">
+            <g class="fx12" >
+              <rect x="-3" y="-11" width="6" height="22" rx="3" fill="#08795d" />
+            </g>
+          </g>
+          <g transform="translate(240 144) scale(1)">
+            <g class="fx13" >
+              <rect x="-3" y="-11" width="6" height="22" rx="3" fill="#08795d" />
+            </g>
+          </g>
+          <g transform="translate(250 144) scale(1)">
+            <g class="fx14" >
+              <rect x="-3" y="-11" width="6" height="22" rx="3" fill="#eaa531" />
+            </g>
+          </g>
+          <g transform="translate(260 144) scale(1)">
+            <g class="fx15" >
+              <rect x="-3" y="-11" width="6" height="22" rx="3" fill="#08795d" />
+            </g>
+          </g>
+          <g transform="translate(270 144) scale(1)">
+            <g class="fx16" >
+              <rect x="-3" y="-11" width="6" height="22" rx="3" fill="#08795d" />
+            </g>
+          </g>
+          <g transform="translate(280 144) scale(1)">
+            <g class="fx17" >
+              <rect x="-3" y="-11" width="6" height="22" rx="3" fill="#08795d" />
+            </g>
+          </g>
+          <g transform="translate(290 144) scale(1)">
+            <g class="fx18" >
+              <rect x="-3" y="-11" width="6" height="22" rx="3" fill="#eaa531" />
+            </g>
+          </g>
+          <g transform="translate(300 144) scale(1)">
+            <g class="fx19" >
+              <rect x="-3" y="-11" width="6" height="22" rx="3" fill="#08795d" />
+            </g>
+          </g>
+          <g transform="translate(310 144) scale(1)">
+            <g class="fx20" >
+              <rect x="-3" y="-11" width="6" height="22" rx="3" fill="#08795d" />
+            </g>
+          </g>
+          <g transform="translate(320 144) scale(1)">
+            <g class="fx21" >
+              <rect x="-3" y="-11" width="6" height="22" rx="3" fill="#08795d" />
+            </g>
+          </g>
+          <g transform="translate(330 144) scale(1)">
+            <g class="fx22" >
+              <rect x="-3" y="-11" width="6" height="22" rx="3" fill="#eaa531" />
+            </g>
+          </g>
+          <g transform="translate(340 144) scale(1)">
+            <g class="fx23" >
+              <rect x="-3" y="-11" width="6" height="22" rx="3" fill="#08795d" />
+            </g>
+          </g>
+          <g transform="translate(350 144) scale(1)">
+            <g class="fx24" >
+              <rect x="-3" y="-11" width="6" height="22" rx="3" fill="#08795d" />
+            </g>
+          </g>
+          <g transform="translate(360 144) scale(1)">
+            <g class="fx25" >
+              <rect x="-3" y="-11" width="6" height="22" rx="3" fill="#08795d" />
+            </g>
+          </g>
+          <g transform="translate(370 144) scale(1)">
+            <g class="fx26" >
+              <rect x="-3" y="-11" width="6" height="22" rx="3" fill="#eaa531" />
+            </g>
+          </g>
+          <g transform="translate(380 144) scale(1)">
+            <g class="fx27" >
+              <rect x="-3" y="-11" width="6" height="22" rx="3" fill="#08795d" />
+            </g>
+          </g>
+          <g transform="translate(390 144) scale(1)">
+            <g class="fx28" >
+              <rect x="-3" y="-11" width="6" height="22" rx="3" fill="#08795d" />
+            </g>
+          </g>
+          <g transform="translate(400 144) scale(1)">
+            <g class="fx29" >
+              <rect x="-3" y="-11" width="6" height="22" rx="3" fill="#08795d" />
+            </g>
+          </g>
+          <g transform="translate(70 122) scale(1)">
+            <g class="click30" opacity="0">
+              <circle cx="0" cy="0" r="22" fill="none" stroke="#08795d" stroke-width="1.5"/>
+            </g>
+          </g>
+        </g>
+        <g class="reveal37" opacity="0">
+          <rect x="0" y="0" width="440" height="47" rx="0" fill="#eaf8ef" />
+          <text x="18" y="31" font-size="21" font-weight="700" fill="#073e30" text-anchor="start" >Nearby workers</text>
+          <text x="422" y="30" font-size="17" font-weight="600" fill="#073e30" text-anchor="end" >Islamabad</text>
+          <circle cx="54" cy="98" r="32" fill="#cfefe5" />
+          <path d="M31 118Q53 95 77 118Q53 140 31 118Z" fill="#073e30" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+          <circle cx="54" cy="92" r="15" fill="#b96f44" />
+          <path d="M37 91Q38 70 55 73Q68 73 71 91Z" fill="#ffbf47" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+          <path d="M36 91H73" fill="none" stroke="#dc9232" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+          <path d="M50 101Q54 104 59 101" fill="none" stroke="#632e15" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+          <text x="105" y="91" font-size="23" font-weight="700" fill="#073e30" text-anchor="start" >Ali  ·  Plumber</text>
+          <text x="105" y="118" font-size="19" font-weight="600" fill="#08795d" text-anchor="start" >Available now</text>
+          <rect x="324" y="78" width="96" height="38" rx="19" fill="#e6edf3" />
+          <text x="372" y="102.95" font-size="17" font-weight="700" fill="#53657a" text-anchor="middle" >1.2 km</text>
+          <rect x="20" y="140" width="400" height="45" rx="11" fill="#08795d" />
+          <text x="220" y="169.5" font-size="20" font-weight="700" fill="#fff" text-anchor="middle" >Request a visit</text>
+          <g class="pointer31" opacity="0">
+            <path d="M1 2 10 37 17 25 25 40 32 36 24 21 38 21Z" fill="#10223c" stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+          </g>
+          <g transform="translate(342 165) scale(1)">
+            <g class="click32" opacity="0">
+              <circle cx="0" cy="0" r="22" fill="none" stroke="#fff" stroke-width="1.5"/>
+            </g>
+          </g>
+        </g>
+        <g class="reveal38" opacity="0">
+          <rect x="0" y="0" width="440" height="47" rx="0" fill="#eaf8ef" />
+          <text x="18" y="31" font-size="21" font-weight="700" fill="#073e30" text-anchor="start" >Booking request</text>
+          <text x="422" y="30" font-size="17" font-weight="600" fill="#073e30" text-anchor="end" >Plumbing</text>
+          <circle cx="75" cy="122" r="42" fill="#e2f6ed" />
+          <circle cx="75" cy="122" r="28" fill="#08795d" />
+          <g transform="translate(75 122) scale(1.6)">
+            <g transform="translate(0 0) scale(1)">
+              <path d="M-7 0l5 5L8-6" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+            </g>
+          </g>
+          <text x="140" y="105" font-size="27" font-weight="700" fill="#073e30" text-anchor="start" >Request sent</text>
+          <text x="140" y="137" font-size="21" font-weight="500" fill="#53657a" text-anchor="start" >Waiting for Ali to confirm</text>
+          <g transform="translate(148 161) scale(1)">
+            <g class="reveal33" >
+              <circle cx="0" cy="0" r="4" fill="#08795d" />
+            </g>
+          </g>
+          <g transform="translate(164 161) scale(1)">
+            <g class="reveal34" >
+              <circle cx="0" cy="0" r="4" fill="#08795d" />
+            </g>
+          </g>
+          <g transform="translate(180 161) scale(1)">
+            <g class="reveal35" >
+              <circle cx="0" cy="0" r="4" fill="#08795d" />
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
